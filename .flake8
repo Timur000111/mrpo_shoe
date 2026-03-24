@@ -1,0 +1,8 @@
+[flake8]
+max-line-length = 120
+exclude =
+    .git,
+    __pycache__,
+    *.egg-info
+per-file-ignores =
+    setup_db.py: E501
